@@ -1,0 +1,71 @@
+export const NAVIGATION_GROUPS = [
+  {
+    id: 'overview',
+    label: 'Overview',
+    items: [
+      { label: 'Dashboard', path: '/dashboard', icon: 'LayoutDashboard' },
+      { label: 'All Listings', path: '/listings', icon: 'Layers' },
+      { label: 'Saved Properties', path: '/saved-properties', icon: 'Bookmark' },
+    ],
+  },
+  {
+    id: 'sources',
+    label: 'Property Sources',
+    items: [
+      { label: 'Google Ads', path: '/google-ads', icon: 'Megaphone' },
+      { label: 'Google Business Listings', path: '/google-business', icon: 'Store' },
+      { label: 'Meta Ads', path: '/meta-ads', icon: 'Share2' },
+      { label: 'Facebook Groups & Marketplace', path: '/facebook-listings', icon: 'Users' },
+      { label: 'WhatsApp Groups', path: '/whatsapp-groups', icon: 'MessageSquare' },
+      { label: 'Telegram Groups', path: '/telegram-groups', icon: 'Send' },
+      { label: 'Newspaper Classifieds', path: '/newspaper-classifieds', icon: 'Newspaper' },
+      { label: 'Property Portals', path: '/property-portals', icon: 'Globe' },
+      { label: 'Authority Schemes', path: '/authority-schemes', icon: 'Landmark' },
+      { label: 'Offline Listings', path: '/offline-listings', icon: 'FilePlus2' },
+    ],
+  },
+  {
+    id: 'management',
+    label: 'Property Management',
+    items: [
+      { label: 'Properties', path: '/properties', icon: 'Building2' },
+      { label: 'Contacts', path: '/contacts', icon: 'Contact' },
+      { label: 'Review Listings', path: '/review-listings', icon: 'ClipboardCheck' },
+      { label: 'Duplicate Properties', path: '/duplicate-properties', icon: 'GitMerge' },
+    ],
+  },
+  {
+    id: 'settings',
+    label: 'Settings & Management',
+    items: [
+      { label: 'Source Health', path: '/source-health', icon: 'Activity' },
+      { label: 'Sources & Groups', path: '/sources-groups', icon: 'Settings2' },
+      { label: 'Users', path: '/users', icon: 'UserCog' },
+      { label: 'Activity Logs', path: '/activity-logs', icon: 'History' },
+    ],
+  },
+];
+
+export const ROUTE_TITLES = {
+  '/dashboard': 'Dashboard Overview',
+  '/listings': 'All Listings',
+  '/saved-properties': 'Saved Properties',
+  '/google-ads': 'Google Ads',
+  '/google-business': 'Google Business Listings',
+  '/meta-ads': 'Meta Ads',
+  '/facebook-listings': 'Facebook Groups & Marketplace',
+  '/whatsapp-groups': 'WhatsApp Groups',
+  '/telegram-groups': 'Telegram Groups',
+  '/newspaper-classifieds': 'Newspaper Classifieds',
+  '/property-portals': 'Property Portals',
+  '/authority-schemes': 'Authority Schemes',
+  '/offline-listings': 'Offline Listings',
+  '/properties': 'Properties',
+  '/contacts': 'Contacts',
+  '/review-listings': 'Review Listings',
+  '/duplicate-properties': 'Duplicate Properties',
+  '/source-health': 'Source Health',
+  '/sources-groups': 'Sources & Groups',
+  '/users': 'Users',
+  '/activity-logs': 'Activity Logs',
+};
