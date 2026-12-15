@@ -17,8 +17,6 @@ import { SOURCES, SOURCE_MAP } from '../../data';
 import { TODAY_IST, formatINR, formatLocation } from '../../utils/formatters';
 import StatCard from '../../components/common/StatCard';
 import StatusLabel from '../../components/common/StatusLabel';
-import PlatformDistribution from '../../components/charts/PlatformDistribution';
-import CollectionChart from '../../components/charts/CollectionChart';
 import SaveButton from '../../components/listings/SaveButton';
 import ListingDetails from '../../components/listings/ListingDetails';
 
@@ -163,16 +161,6 @@ export default function DashboardPage() {
               ))}
             </tbody>
           </table>
-        </div>
-      </section>
-
-      {/* Section C: Advertisement Collection Analytics */}
-      <section className="grid grid-cols-1 lg:grid-cols-12 gap-4">
-        <div className="lg:col-span-5">
-          <PlatformDistribution listings={listings} />
-        </div>
-        <div className="lg:col-span-7">
-          <CollectionChart listings={listings} />
         </div>
       </section>
 
